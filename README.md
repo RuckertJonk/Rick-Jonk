@@ -1,28 +1,29 @@
-# Rick-Jonk
+# Rick Jonk
 
-# 👋Hallo, ik ben Rick Jonk
+## 👋 Hallo, ik ben Rick Jonk
 
-Welkom op mijn GitHub-profiel! Ik ben een student Software Developer op de Bit Academy en ik werk graag aan webprojecten met HTML, CSS en PHP.
+Welkom op mijn GitHub-profiel! Ik ben een Software Developer in opleiding aan Bit Academy met een focus op backend development. Ik werk graag aan webprojecten met HTML, CSS, PHP en MySQL.
 
-## 💻Waar ik mee werk
+## 💻 Waar ik mee werk
 
-- **HTML** - Structuur en semantiek van wabpagina's
-- **CSS** - Styling en layout
-- **PHP** - Dynamische functionaliteit en server-side scripting
+- **HTML** – Structuur en semantiek van webpagina’s  
+- **CSS** – Styling en layout  
+- **PHP** – Server-side scripting en dynamische functionaliteit  
+- **MySQL** – Databases, queries en data‑beheer  
 
-## 📂Schoolprojecten
+## 📂 Schoolprojecten
 
-- **Netflix namaak** - Een project gemaakt met Tailwind
-- **One Peak** - Een project over de One Piece Strawhat crew
+- **Netflix Clone** – Gebouwd met Tailwind CSS  
+- **One Peak** – Een project gebaseerd op de One Piece Strawhat Crew  
 
-## 🎯Mijn doelen
+## 🎯 Mijn doelen
 
-- Beter worden met PHP en HTML
-- Beter worden met Javascript
+- Mijn PHP‑ en MySQL‑skills verder ontwikkelen  
+- Meer leren over JavaScript  
 
-## Je kunt me bereiken met
+## 📬 Contact
 
-- 📧E-mail: [rickjonk1@icloud.com]
-- 💼LinkedIn: [Rick Jonk]
+- **E-mail:** rickjonk1@icloud.com  
+- **LinkedIn:** Rick Jonk  
 
 Dankjewel voor het bezoeken van mijn profiel!
