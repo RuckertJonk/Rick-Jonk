@@ -14,7 +14,8 @@ Welkom op mijn GitHub-profiel! Ik ben een Software Developer in opleiding aan Bi
 ## 📂 Schoolprojecten
 
 - **Netflix Clone** – Gebouwd met Tailwind CSS  
-- **One Peak** – Een project gebaseerd op de One Piece Strawhat Crew  
+- **One Peak** – Een project gebaseerd op de One Piece Strawhat Crew
+- **Team-Select** - Choose your team to train with and begin your journey.
 
 ## 🎯 Mijn doelen
 
